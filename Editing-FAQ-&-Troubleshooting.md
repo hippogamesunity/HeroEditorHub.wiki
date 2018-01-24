@@ -5,6 +5,14 @@
 4. If your sprite if firearm then add its params to FirearmCollection object
 5. Run and test!
 
+### How can I add new animations?
+We use Unity built-in animation system to create animations. So it's realy ease to create your own and modify ours!
+1. Select Character/Animation object
+2. Open Animation window
+3. Create/modify animation clip
+4. Go to Animator window
+5. Handle animation layer, transitions and parameters
+
 ### Does you editor support 4-direction characters?
 No, our characters are 2-directions.
 
