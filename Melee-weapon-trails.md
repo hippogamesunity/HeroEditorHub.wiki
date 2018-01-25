@@ -7,3 +7,5 @@ Our editor supports melee weapon trails. Those trails are optional sprites and c
 6. Select _SpriteCollection_ object
 7. Press "_Read trails_" button 
 8. New trails should be assigned to _MeleeWeaponTrail1H_ and _MeleeWeaponTrail2H_ properties of _SpriteCollection_
+
+Trail sprites are attached to melee weapon sprites and can be enabled in animation (in slash clip for example).
