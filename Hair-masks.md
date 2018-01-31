@@ -1,4 +1,4 @@
-Hair mask is attached to Hair sprite renderer. It is used to partially hide hair.
+Hair mask is attached to _Hair_ sprite renderer. It is used to partially hide hair.
 There are 3 types of masks defined in HairMaskType enum:
 * None - don't crop, show full hair sprite
 * HelmetMask - use helmet mask if exists, sprite will be visible outside the mask
