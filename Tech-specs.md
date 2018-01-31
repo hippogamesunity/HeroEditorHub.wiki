@@ -1,5 +1,5 @@
 * Latest Unity 2017 support
-* Good project structure
+* Clean project structure
 * Clean C# source code with comments and script reference
 * LINQ (C#) usage
 * Partially precompiled code (DLL)
