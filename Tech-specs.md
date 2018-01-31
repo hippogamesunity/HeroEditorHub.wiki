@@ -1,8 +1,8 @@
 * Latest Unity 2017 support
+* Good project structure
 * Clean C# source code with comments and script reference
 * LINQ (C#) usage
-* Good project structure
-* Optimized performance
 * Partially precompiled code (DLL)
+* Optimized performance
 * Mobile friendly
 * Any platform (PC, Android, iOS, WebGL)
