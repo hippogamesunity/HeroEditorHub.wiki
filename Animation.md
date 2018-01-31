@@ -1,6 +1,6 @@
 Select _Dummy/Animation_ from scene or _Human.controller_ from _Project_ window. Then open _Window/Animator_. You will see all our animations.
 There are three layers: Upper, Lower and Head. Each of them is independent. It means you can play any animation available for each layer simultaneously.
-On Parameters tab, you will see all parameters that control animation transitions.
+On _Parameters_ tab, you will see all parameters that control animation transitions.
 Select each layer to see animation flow.
 You can switch animations with the following ways:
 1. Most simple way. Just call _Character.Animator.Play_. This will immediately play animation clip by its name, without any transition and smooth.
