@@ -1,1 +1,1 @@
-Here is our email: hippogamesunity@gmail.com, so feel free to ask your questions and request new features!
+Here is our email - hippogamesunity@gmail.com, so feel free to ask your questions and request new features!
