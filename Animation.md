@@ -1,4 +1,4 @@
-Select _Dummy/Animation_ from scene or _Human.controller_ from Project window. Then open Window/Animator. You will see all our animations.
+Select _Dummy/Animation_ from scene or _Human.controller_ from _Project_ window. Then open _Window/Animator_. You will see all our animations.
 There are three layers: Upper, Lower and Head. Each of them are independent. It means you can play any animation available for each layer simultaneously.
 On Parameters tab, you will see all parameters that control animation transitions.
 Select each layer to see animation flow.
