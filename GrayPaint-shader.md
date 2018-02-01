@@ -1,4 +1,4 @@
-_GrayPaint_ is our custom shader. It is designed to change color of only "gray" image areas.
+_GrayPaint_ is our custom shader. It is designed to change the color of only "gray" image areas.
 
 Materials based on GrayPaint shader have additional parameters:
 - _Saturation Bound_ determines what pixels can be considered as "gray" (0.25 by default)
