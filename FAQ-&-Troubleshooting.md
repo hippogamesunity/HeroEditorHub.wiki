@@ -1,3 +1,7 @@
+### I've got issues after upgrading to PRO
+1. Reload active scene
+2. Please select [SpriteCollection] and press [Refresh] button
+
 ### How can I add new weapons, armors and other sprites?
 1. Create new sprite, you can use any our sprite as sample
 2. Set the same sprite settings (and spritesheet for multiple sprites). You can use our script [Window/Military Heroes/Copy Sprite Layout]
@@ -28,6 +32,3 @@ Yes, they are fully compatible. You can simple copy weapons and equipment from F
 
 ### Do the sprites from Military Heroes compatible with Fantasy Heroes Editor?
 Yes, they are fully compatible. You can simple copy weapons and equipment from MH to FH.
-
-### I've got issues after upgrading to PRO
-Please select [SpriteCollection] and press [Refresh] button
