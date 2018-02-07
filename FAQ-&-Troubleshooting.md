@@ -1,6 +1,7 @@
 ### I've got issues after upgrading to PRO
 1. Reload active scene
 2. Please select [SpriteCollection] and press [Refresh] button
+3. If it doesn't help, simply remove [Basic] version and reimport [PRO] version
 
 ### How can I add new weapons, armors and other sprites?
 1. Create new sprite, you can use any our sprite as sample
