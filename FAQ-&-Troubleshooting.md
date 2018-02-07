@@ -24,7 +24,10 @@ We can advise you [Sci-Fi Arsenal] by Kenneth "Archanor" Foldal Moe: https://www
 Visit Unity Asset Store! Just search by keywords: weapon, firearm, gun, sounds, effects. Hope you'll find what you need!
 
 ### Do the sprites from Fantasy Heroes compatible with Military Heroes Editor?
-Yes, they are almost compatible. You can simple copy weapons and equipment from FH to MH. There are some differences in armor layout: in MH we've added Sleeve and Finger parts, so you could just copy them from any MH armor. Anyway, missed parts will not produce any errors.
+Yes, they are fully compatible. You can simple copy weapons and equipment from FH to MH.
 
 ### Do the sprites from Military Heroes compatible with Fantasy Heroes Editor?
-No, we don't provide back compatibility, at least now.
+Yes, they are fully compatible. You can simple copy weapons and equipment from MH to FH.
+
+### I've got issues after upgrading to PRO
+Please select [SpriteCollection] and press [Refresh] button
