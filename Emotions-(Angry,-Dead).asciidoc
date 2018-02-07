@@ -1,0 +1,2 @@
+You can customize default emotions (Angry, Dead):
+1. Select Dummy/Animation/Torso/Head
