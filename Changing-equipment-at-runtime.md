@@ -2,6 +2,7 @@
 2. Let's assume your script already has assigned properties [SpriteCollection] and [Character].
 3. Set [Character] sprites:
 > Character.Shield = SpriteCollection.Shield[0].Sprite;
+
 > Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
 4. Call [Initialie]:
 > Character.Initialize();
