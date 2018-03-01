@@ -1,0 +1,9 @@
+1. Copy [SpriteCollection] object from our scene to your scene
+2. Let's assume your script already has assigned properties [SpriteCollection] and [Character].
+3. Set [Character] sprites:
+> Character.Shield = SpriteCollection.Shield[0].Sprite;
+> Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
+4. Call [Initialie]:
+> Character.Initialize();
+5. Alternatively you can set sprites directly:
+> Character.ShieldRenderer.sprite = SpriteCollection.Shield[0].Sprite;
