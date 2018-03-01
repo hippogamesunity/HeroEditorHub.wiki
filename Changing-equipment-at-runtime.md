@@ -8,3 +8,5 @@
 > Character.Initialize();
 5. Alternatively you can set sprites directly:
 > Character.ShieldRenderer.sprite = SpriteCollection.Shield[0].Sprite;
+
+Tip: you can associate your equipment items with [Sprite Collection] by Name or by Id. Those properties can be also used to store your character data.
