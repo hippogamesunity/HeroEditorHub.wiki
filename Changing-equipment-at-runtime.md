@@ -10,4 +10,4 @@
 > Character.ShieldRenderer.sprite = SpriteCollection.Shield[0].Sprite;
 
 
-_Tip: you can associate your equipment items with [Sprite Collection] by Name or by Id. Those properties can be also used to store your character data._
+_Tip: you can associate your equipment items with [SpriteCollection] by Name or by Id. Those properties can be also used to store your character data._
