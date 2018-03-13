@@ -3,6 +3,8 @@
 3. Set [Character] sprites:
 > Character.Shield = SpriteCollection.Shield[0].Sprite;
 
+> Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
+
 > Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
 4. Call [Initialie]:
 > Character.Initialize();
