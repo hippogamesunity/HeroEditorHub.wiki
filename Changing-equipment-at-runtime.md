@@ -12,7 +12,6 @@
 >Character.HelmetMask = SpriteCollection.HelmetMask.Single(i => i.Name == "Cap").Sprite;
 >Character.HairMaskType = HairMaskType.HelmetMask; // None, HelmetMask, HeadMask
 
-https://github.com/hippogamesunity/HeroEditorHub/wiki/Changing-equipment-at-runtime
 4. Call [Initialize]:
 > Character.Initialize();
 5. Alternatively you can set sprites directly:
