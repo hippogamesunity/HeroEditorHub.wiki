@@ -1,7 +1,7 @@
 1. Copy [SpriteCollection] object from our scene to your scene
 2. Let's assume your script already has assigned properties [SpriteCollection] and [Character].
 3. Set [Character] sprites:
-``Character.Shield = SpriteCollection.Shield[0].Sprite;
+`Character.Shield = SpriteCollection.Shield[0].Sprite;`
 
 ``Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
 ``Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!
