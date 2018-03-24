@@ -1,12 +1,18 @@
 1. Copy [SpriteCollection] object from our scene to your scene
 2. Let's assume your script already has assigned properties [SpriteCollection] and [Character].
 3. Set [Character] sprites:
-> Character.Shield = SpriteCollection.Shield[0].Sprite;
+``Character.Shield = SpriteCollection.Shield[0].Sprite;
 
-> Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
-> Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!
+``Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
+``Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!
 
-> Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
+``Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
+
+``Character.Helmet = SpriteCollection.Helmet.Single(i => i.Name == "Cap").Sprite;
+``Character.HelmetMask = SpriteCollection.HelmetMask.Single(i => i.Name == "Cap").Sprite;
+``Character.HairMaskType = HairMaskType.HelmetMask; // None, HelmetMask, HeadMask
+
+https://github.com/hippogamesunity/HeroEditorHub/wiki/Changing-equipment-at-runtime
 4. Call [Initialize]:
 > Character.Initialize();
 5. Alternatively you can set sprites directly:
