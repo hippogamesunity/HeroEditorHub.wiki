@@ -3,8 +3,8 @@
 3. Set [Character] sprites:
 `Character.Shield = SpriteCollection.Shield[0].Sprite;`
 
-``Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
-``Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!
+Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
+Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!`
 
 ``Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
 
