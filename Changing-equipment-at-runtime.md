@@ -6,7 +6,7 @@
 >Character.PrimaryMeleeWeapon = SpriteCollection.MeleeWeapon1H[0].Sprite;
 >Character.WeaponType = WeaponType.Melee1H; // Don't forget to set correct weapon type!
 
->Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites;
+>Character.Armor = SpriteCollection.Armor.Single(i => i.Name == "Hunter").Sprites; // Use LinQ
 
 >Character.Helmet = SpriteCollection.Helmet.Single(i => i.Name == "Cap").Sprite;
 >Character.HelmetMask = SpriteCollection.HelmetMask.Single(i => i.Name == "Cap").Sprite;
