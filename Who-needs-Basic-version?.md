@@ -1,0 +1,1 @@
+If you need unique custom characters and you have an artist in your team, just buy Basic version and draw your own sprites! You'll get full editor version with all features for importing and using your own sprites.
