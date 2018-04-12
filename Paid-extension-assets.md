@@ -1,1 +1,0 @@
-We provide additional editor extension assets, such as new sprite collections. Please visit our page on the Asset Store to find our extension assets: https://assetstore.unity.com/publishers/11086
