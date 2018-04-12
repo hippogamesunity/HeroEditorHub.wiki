@@ -5,8 +5,8 @@ Our assets are available on Unity Asset Store:
 * Fantasy Heroes: Character Editor [Basic] http://u3d.as/P8N
 * Military Heroes: Character Editor [PRO] http://u3d.as/14qb
 * Military Heroes: Character Editor [Basic] http://u3d.as/14qc
-* Sci-Fi Heroes: Character Editor [Basic] http://u3d.as/18Pt
 * Sci-Fi Heroes: Character Editor [PRO] http://u3d.as/18Pr
+* Sci-Fi Heroes: Character Editor [Basic] http://u3d.as/18Pt
 * Fantasy Inventory System http://u3d.as/Zcc
 * Fantasy Heroes: Style (Extension) http://u3d.as/12bf
 * Fantasy Heroes: Undead (Extension) http://u3d.as/X4p
