@@ -1,0 +1,2 @@
+Navigate to [Window/Hero Editor/Sprite Import Settings]. This tool will help you to change all sprites import settigns (size, compression, quality, tags).
+Use packing tag [Auto] only for sprites from Hero Editor either specify custom packing tag.
