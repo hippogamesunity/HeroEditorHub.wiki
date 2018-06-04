@@ -1,9 +1,8 @@
 We make all our animations with built-in Unity animation system. So you can edit them and create your own.
-
-You can find all animations in Animation folder
-Human.controller contains all animation data
-Use Animation window to edit and create animations
-Use Animator window to edit transitions
+* You can find all animations in _Animation_ folder
+* _Human.controller_ contains all animation data
+* Use _Animation_ window to edit and create animations
+* Use _Animator_ window to edit transitions
 
 Select _Dummy/Animation_ from scene or _Human.controller_ from _Project_ window. Then open _Window/Animator_. You will see all our animations.
 There are three layers: Upper, Lower and Head. Each of them is independent. It means you can play any animation available for each layer simultaneously.
