@@ -33,3 +33,6 @@ Yes, they are fully compatible. You can simple copy weapons and equipment from F
 
 ### Do the sprites from Military Heroes compatible with Fantasy Heroes Editor?
 Yes, they are fully compatible. You can simple copy weapons and equipment from MH to FH.
+
+### Why FH price is much more then MH and SFH?
+Fantasy Heroes is our most popular asset, that's why it contains much more sprites. More artist's work results more high price, thantks for understanding.
