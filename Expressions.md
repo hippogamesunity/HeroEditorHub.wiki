@@ -5,7 +5,7 @@ If you'll open your character with an editor, you'll find:
 
 You can change these properties manually or with an editor (from expressions section).
 
-**But how does the animation change the expressions?** The animation simply calls an animation event [SetExpression] with an expression name. [AnimationEvents] script attached to a character handles all animation events and calls [SetExpression] on [Character].
+**But how does the animation change the expressions?** The animation simply calls an animation event [SetExpression] with an expression name. [AnimationEvents] script that is attached to a character handles all animation events and calls [SetExpression] on [Character].
 
 **Can I change the expressions manually?** Sure, simple call [SetExpression] on [Character].
 
