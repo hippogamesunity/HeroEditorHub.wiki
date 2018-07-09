@@ -5,8 +5,8 @@ There is a build-in enum [ExpressionType] with the following expressions: [Norma
 
 You can change these properties manually or with editor (from expressions section).
 
-**But how does animation change expressions?** Animation simply calls animation event [SetExpression] with expression name. [AnimationEvents] script attached to character handles animation events and calls [SetExpression] on [Character].
+**But how does the animation change the expressions?** The animation simply calls an animation event [SetExpression] with expression name. [AnimationEvents] script attached to a character handles all animation events and calls [SetExpression] on [Character].
 
-**Can you change expressions manually?** Sure, simple call [SetExpression] on [Character].
+**Can I change the expressions manually?** Sure, simple call [SetExpression] on [Character].
 
-**Why some expression sprites are null?** Yes, they can be null. In this case, a sprite from normal animation will be used.
+**Why some expression sprites are null?** Yes, they can be null. In this case, a sprite from [ExpressionNormal] will be used.
