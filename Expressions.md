@@ -3,7 +3,7 @@ There is a build-in enum [ExpressionType] with the following expressions: [Norma
 [Character] has [ExpressionType] prorerty that controls characters' expression.
 [Character] has [ExpressionNormal], [ExpressionAngry], [ExpressionDead] properties, each of them is a list of 3 sprites for eyebrows, eyes and a mouth.
 
-You can change these properties manually or with editor (from expressions section).
+You can change these properties manually or with an editor (from expressions section).
 
 **But how does the animation change the expressions?** The animation simply calls an animation event [SetExpression] with expression name. [AnimationEvents] script attached to a character handles all animation events and calls [SetExpression] on [Character].
 
