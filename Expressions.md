@@ -1,7 +1,7 @@
-There is a build-in enum [ExpressionType] with the following expressions: [Normal], [Angry], [Dead].
-[Character] has [Expressions] section (properties).
-[Character] has [ExpressionType] prorerty that controls characters' expression.
-[Character] has [ExpressionNormal], [ExpressionAngry], [ExpressionDead] properties, each of them is a list of 3 sprites for eyebrows, eyes and a mouth.
+There are 3 basic expressions: [Normal], [Angry], [Dead].
+[Character] has [Expressions] section in properties.
+[Character] has [Expression] prorerty that controls characters' expression. It's expression name (string).
+[Character] has also [Expressions] list, each of its' items is a list of 3 sprites for eyebrows, eyes and a mouth.
 
 You can change these properties manually or with an editor (from expressions section).
 
@@ -10,3 +10,5 @@ You can change these properties manually or with an editor (from expressions sec
 **Can I change the expressions manually?** Sure, simple call [SetExpression] on [Character].
 
 **Why some expression sprites are null?** Yes, they can be null. In this case, a sprite from [ExpressionNormal] will be used.
+
+**Can I add my custom expressions** Sure, just extend [Character.Expressions] list (from an editor) and call [Character.SetExpression] (from a code).
