@@ -11,4 +11,4 @@ You can change these properties manually or with an editor (from expressions sec
 
 **Can I add my custom expressions** Sure, just extend [Character.Expressions] list (from an editor) and call [Character.SetExpression] (from a code).
 
-**Why some expression sprites are null?** Yes, they can have a null value. In this case, a sprite from [ExpressionNormal] will be used.
+**Why some expression sprites are null?** Yes, they can have null values. In this case, a sprite from [ExpressionNormal] will be used.
