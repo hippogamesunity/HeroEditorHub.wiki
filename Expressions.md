@@ -1,7 +1,7 @@
 There is a build-in enum [ExpressionType] with the following expressions: [Normal], [Angry], [Dead].
 [Character] has [Expressions] section (properties).
 [Character] has [ExpressionType] prorerty that controls characters' expression.
-[Character] has [ExpressionNormal], [ExpressionAngry], [ExpressionDead] properties, each of them is a list of 3 sprites: eyebrows, eyes and mouth.
+[Character] has [ExpressionNormal], [ExpressionAngry], [ExpressionDead] properties, each of them is a list of 3 sprites for eyebrows, eyes and a mouth.
 
 You can change these properties manually or with editor (from expressions section).
 
