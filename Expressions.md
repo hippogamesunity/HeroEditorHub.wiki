@@ -1,4 +1,4 @@
-There are 3 basic expressions: [Default], [Angry], [Dead]. They are in [Character.Expressions] list.
+There are 3 basic expressions: [Default], [Angry], [Dead]. They are all in [Character.Expressions] list.
 [Character] has [Expressions] section in properties.
 [Character] has [Expression] prorerty that controls characters' expression. It's expression name (string).
 [Character] has also [Expressions] list, each of its' items is a list of 3 sprites for eyebrows, eyes and a mouth.
