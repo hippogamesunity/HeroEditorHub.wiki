@@ -1,3 +1,5 @@
+Character Editor supports face expressions (or emotions). Simple sprite swap is used to change emotions.
+
 There are 3 basic expressions: [Default], [Angry], [Dead]. They are all in [Character.Expressions] list.
 If you'll open your character with an editor, you'll find:
 - [Character] has [Expression] prorerty that controls characters' expression. It's expression name (string).
