@@ -14,3 +14,5 @@ You can change these properties manually or with an editor (from expressions sec
 **Can I add my custom expressions** Sure, just extend [Character.Expressions] list (from an editor) and call [Character.SetExpression] (from a code).
 
 **Why some expression sprites are null?** Yes, they can have null values. In this case, a sprite from the first expression in [Expressions] list will be used.
+
+**How to upgrade my characters that were created in previous editor versions? They have no face now!** Select your character prefab, find [Expressions] property and create 3 dictionary values: [Default], [Angry], [Dead]. Then you can load yout character in editor, set expressions and save it. Or you can simply assign [Default], [Angry], [Dead] expressions directly in [Expressions] property of a prefab.
