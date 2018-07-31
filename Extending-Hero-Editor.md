@@ -1,4 +1,4 @@
-If you need a new feature, the simplest way is to request it from us. Just create and issue on GitHub.
+If you need a new feature, the simplest way is to request it from us. Just create an issue on GitHub.
 If you still want to modify the editor by yourself, please keep in mind:
 * some editor code is hidden in DLL
 * in case of code editor modification you can miss new updates and support
