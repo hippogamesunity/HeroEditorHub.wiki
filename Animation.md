@@ -5,7 +5,7 @@ We make all our animations with built-in Unity animation system. So you can edit
 * Use _Animator_ window to edit transitions
 
 Select _Dummy/Animation_ from the main scene or _Human.controller_ from _Project_ window. Then open _Window/Animator_. You will see all our animations.
-There are three layers: Upper and Lower. Each of them is independent. It means you can play any animation available for each layer simultaneously.
+There are 2 layers: Upper and Lower. Each of them is independent. It means you can play any animation available for each layer simultaneously.
 On _Parameters_ tab, you will see all parameters that control animation transitions.
 Select each layer to see the animation flow.
 You can switch the animations with the following ways:
