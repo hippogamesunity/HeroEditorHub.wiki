@@ -9,6 +9,6 @@ There are 2 layers: Upper and Lower. Each of them is independent. It means you c
 On _Parameters_ tab, you will see all parameters that control animation transitions.
 Select each layer to see the animation flow.
 You can switch animations with the following ways:
-1. The most simple way. Just call _Character.Animator.Play_. This will immediately play an animation clip by its name, without any transition and smooth.
+1. The most simple way. Just call _Character.Animator.Play_. This will immediately play an animation clip by its' name, without any transition and smooth.
 1. More advanced way. Call _Character.Animator.CrossFade_, this will fade a new animation in over a period of time seconds and will fade other animations out.
 1. However, the best way is to use animation parameters to control animation transitions. It can take time to learn animation parameters effects.
