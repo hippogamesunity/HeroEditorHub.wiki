@@ -12,6 +12,8 @@
 >Character.HelmetMask = SpriteCollection.HelmetMask.Single(i => i.Name == "Cap").Sprite;
 >Character.HairMaskType = HairMaskType.HelmetMask; // None, HelmetMask, HeadMask
 
+>Character.PrimaryMeleeWeaponTrailRenderer.sprite = SpriteCollection.MeleeWeaponTrail1H[0].Sprite; // Set trail
+
 4. Call [Initialize]:
 > Character.Initialize();
 5. Alternatively you can set the sprites directly:
