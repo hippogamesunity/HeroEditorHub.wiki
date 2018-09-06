@@ -4,4 +4,4 @@
 
 **SpriteCollection** performs auto refresh with **OnPostprocessAllAssets** callback. You can manually refresh **SpriteCollection** by pressing **Refresh** button on it. You can also enable debug logging by selecting **Logging** checkbox.
 
-**SpriteCollection** is also responsible for generating melee weapon trails (as they can't be generated in runtime and should be generated in editor mode). To generate melee weapon trails manually just press **Update melee weapon trails** button on **SpriteCollection**
+**SpriteCollection** is also responsible for generating melee weapon trails (as they can't be generated in runtime and should be generated in editor mode). To generate melee weapon trails manually just press **Update melee weapon trails** button on **SpriteCollection**.
