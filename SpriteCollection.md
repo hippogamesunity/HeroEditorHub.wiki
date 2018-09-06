@@ -1,4 +1,4 @@
-**SpriteCollection** is an object that contains the full lists of all items in editor. Items are data containers of **SpriteGroupEntry** type, the contains Name, Collection name and Sprite (or Sprites in case of multiple sprites).
+**SpriteCollection** is an object that contains the full lists of all items in editor. Items are data containers of **SpriteGroupEntry** type, they contains Name, Collection name and Sprite (or Sprites in case of multiple sprites).
 
 **SpriteCollection** is a singleton, this means you can access it in runtime like **SpriteCollection.Instance**.
 
