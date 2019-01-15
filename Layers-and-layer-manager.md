@@ -1,4 +1,4 @@
-When you have multiple charactes on scene they may become overlapped. To handle the correct order you can use 2 solutions:
+When you have multiple charactes on scene they may become overlapped. To handle the correct order of different character's parts you can use 2 solutions:
 - use **Sorting Layer**. Each **Sprite Renderer** has **Sorting Layer** and **Order in Layer**.
 - use **Z-coordinate** if your world is 3D.
 
