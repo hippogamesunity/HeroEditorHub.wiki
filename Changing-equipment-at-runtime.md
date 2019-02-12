@@ -5,3 +5,6 @@ Yes, it's possible! Moreover, it's pretty simple =)
 3. Refer to **ExampleScripts/ChangingEquipment.cs** for code examples as well as to **Character** methods, for example **Character.EquipMeleeWeapon**
 
 Did you know **SpriteCollection** is a singleton? Just call **SpriteCollection.Instance**!
+
+Example:
+> var armorSprites = HeroEditor.Common.SpriteCollection.Instance.Armor.Single(i => i.Name == "CardinalArmor" && i.Collection == "SpellMasters").Sprites;
