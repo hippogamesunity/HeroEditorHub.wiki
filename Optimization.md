@@ -2,9 +2,9 @@ At first refer to Unity docs: [Sprite Atlas](https://docs.unity3d.com/Manual/cla
 
 First steps:
 - Enable Packing from Edit/Project Settings/Editor/Sprite Packer
-- Create Sprite Atlas
+- Create a Sprite Atlas
 
-This will put all you sprites to a single texture. This will greatly affect performane. If you have just a few characters, making a single large Sprite Atlas is a good idea.
+This will put all your sprites to a single texture and will optimize your game. If you have just a few characters, making a single large Sprite Atlas is a good idea.
 
 Next steps:
 - create a few Sprite Atlases, but keep them small (put only sprites you gonna use)
