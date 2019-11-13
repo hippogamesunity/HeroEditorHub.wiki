@@ -1,4 +1,4 @@
-At first refer to Unity docs: [Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) and [Batching](ttps://docs.unity3d.com/Manual/DrawCallBatching.html).
+At first refer to Unity docs: [Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) and [Batching](https://docs.unity3d.com/Manual/DrawCallBatching.html).
 
 First steps:
 - Enable Packing from Edit/Project Settings/Editor/Sprite Packer
