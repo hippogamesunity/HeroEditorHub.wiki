@@ -40,5 +40,5 @@ Fantasy Heroes is our most popular asset, that's why it contains much more sprit
 ### I've got some visible artefacts (gray squares, lines, outline)
 Try to set camera's background color alfa to 0!
 
-### Compatibility with LWRP (eyes are not displayed on Android)
+### Compatibility with LWRP (purple sprites/materials)
 After enabling LWRP you should fix all user shaders by replacing "LightMode" = "ForwardBase" with "RenderPipeline" = "LightweightPipeline" (mainly GrayPaint.shader)
