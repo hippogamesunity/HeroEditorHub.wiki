@@ -7,11 +7,6 @@ Make sure you've set Auto Graphic API (Player Settings).
 ### Compatibility with LWRP (purple eyes)
 After enabling LWRP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline"_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).
 
-### I've got issues after upgrading to PRO
-1. Reload active scene
-2. Please select [SpriteCollection] and press [Refresh] button
-3. If it doesn't help, simply remove [Basic] version and reimport [PRO] version
-
 ### How can I add new weapons, armors and other sprites?
 1. Create new sprite, you can use any our sprite as sample
 2. Set the same sprite settings (and spritesheet for multiple sprites). You can use our script [Window/Hero Editor/Copy Sprite Layout]
