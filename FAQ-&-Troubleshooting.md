@@ -1,3 +1,6 @@
+### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
+Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
+
 ### No eyes in builds
 Make sure you've set Auto Graphic API (Player Settings).
 
