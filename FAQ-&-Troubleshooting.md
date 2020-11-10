@@ -10,7 +10,7 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 ### How can I add new weapons, armors and other sprites?
 1. Create new sprite, you can use any our sprite as sample
 2. Set the same sprite settings (and spritesheet for multiple sprites). You can use our script [Window/Hero Editor/Copy Sprite Layout]
-3. Make sure SpriteCollection object contains your sprite
+3. Make sure Resources/SpriteCollection contains your sprite (press Refresh if needed)
 4. If your sprite if firearm then add its params to FirearmCollection object
 5. Run and test!
 
