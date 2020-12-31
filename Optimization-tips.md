@@ -1,4 +1,6 @@
-At first, make sure that all atlases from `Assets\HeroEditor\FantasyHeroes\Atlases` are set **Include in Build**. Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Setitngs/Editor`).
+At first, make sure that `Assets\HeroEditor\FantasyHeroes\Atlases\Sprites.spriteatlas` is set **Include in Build**. Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Setitngs/Editor`).
+
+If you're using icons, also **Include in Build** icons atlas `Assets\HeroEditor\FantasuIcons\Atlases\Icons.spriteatlas`.
 
 What may be the final size of the asset in your builds?
 Well, for example, all sprites from the asset packed to atlases will take about **30-40 Mb** of your APK on Android. **BUT** these atlases will take about **300Mb** of a device RAM when loaded into memory. This may be an issue for old devices.
