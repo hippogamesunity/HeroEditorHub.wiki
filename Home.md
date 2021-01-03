@@ -4,3 +4,4 @@ Most polular sections:
 * [FAQ & Troubleshooting](https://github.com/hippogamesunity/HeroEditorHub/wiki/FAQ-&-Troubleshooting)
 * [Animation tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Animation-tips)
 * [Changing equipment at runtime](https://github.com/hippogamesunity/HeroEditorHub/wiki/Changing-equipment-at-runtime)
+* [Sprite Sheet Maker](https://github.com/hippogamesunity/HeroEditorHub/wiki/Sprite-Sheet-Maker)
