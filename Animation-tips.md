@@ -4,7 +4,7 @@ If you're a beginner in Unity, just refer to `CharacterAnimation.cs` for code ex
 ### How to edit and create new animations?
 We make all our animations with built-in Unity animation system. You can edit them and create your own, it's not so difficult as you may think.
 * You can find all animations in `HeroEditor/Common/Animation` folder
-* `Human.controller` contains all animation states and transitions, you can open it with **Animator** windows
+* `Human.controller` contains all animation states and transitions, you can open it with **Animator** window
 * Use **Animation** window to edit and create animations and transitions
 
 Character animation has 2 layers: **Upper** and **Lower**. This allows us to play different combinations for upper and lower body animation. For example, we can play **Slash** while walking or **Jab** while running. You can see the full list of layers in **Layers** section of **Animator** window.
