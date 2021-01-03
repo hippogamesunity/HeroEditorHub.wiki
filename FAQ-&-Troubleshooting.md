@@ -8,7 +8,7 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 
 ### Do you need custom arts (comissions)?
-Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h. All custom arts will be included to Hero Editor. Also you can jump to the next section if you want to create new arts by yourself.
+Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h. All custom arts will be included to our asset and will be deployed as **.package** (includede to **SpriteCollection** and **IconCollection** as well). Also you can jump to the next section if you want to create new arts by yourself.
 
 ### How to add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
