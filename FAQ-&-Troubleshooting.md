@@ -10,13 +10,8 @@ Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 ### How can I add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
 
-### How can I add new animations?
-We use Unity built-in animation system to create animations. So it's realy ease to create your own and modify ours!
-1. Select Character/Animation object
-2. Open Animation window
-3. Create/modify animation clip
-4. Go to Animator window
-5. Handle animation layer, transitions and parameters
+### How can I play, edit and create new new animations?
+[Animation tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Animation-tips)
 
 ### Does you editor support 4-direction characters?
 No, our characters are 2-directions.
