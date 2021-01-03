@@ -6,7 +6,7 @@ Here is the list for merging all collections:
 * [UH]
 * MilitaryHeroes
 * [MH]
-* SciFiHeroes
-* [SFH]
+* CyberpunkHeroes
+* [CPH]
 * WesterHeroes
 * [WH]
