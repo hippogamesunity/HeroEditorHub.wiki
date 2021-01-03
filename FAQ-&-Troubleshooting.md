@@ -7,6 +7,9 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 ### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
 Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 
+### Do you need custom arts?
+Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h. Also you can jump to the next section if you want to create new arts by yourself.
+
 ### How to add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
 
