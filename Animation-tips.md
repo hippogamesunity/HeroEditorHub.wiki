@@ -1,5 +1,5 @@
 ### How to play animations from code?
-Just refer to `CharacterAnimation.cs` for code examples.
+If you're a beginner in Unity, just refer to `CharacterAnimation.cs` for code examples. Otherwise, jump to the next section.
 
 ### How to edit and create new animations?
 We make all our animations with built-in Unity animation system. So you can edit them and create your own.
