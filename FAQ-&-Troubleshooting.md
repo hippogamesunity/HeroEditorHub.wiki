@@ -18,7 +18,7 @@ No, our characters are 2-directions. But we have another asset [Fantasy Heroes: 
 
 ### Where can I get new weapon effects?
 You can find all required effects on the Asset Store!
-We can advise you [Sci-Fi Arsenal] by Kenneth "Archanor" Foldal Moe: https://www.assetstore.unity3d.com/en/#!/content/60519 as it fits perfectly with our weapons!
+I can advise you [Magic Arsenal](https://assetstore.unity.com/packages/vfx/particles/spells/magic-arsenal-20869) and  [Sci-Fi Arsenal](https://assetstore.unity.com/packages/vfx/particles/sci-fi-arsenal-60519) by Kenneth "Archanor" Foldal Moe as it fits perfectly with our weapons!
 
 ### Where can I get new weapon sounds?
 Visit Unity Asset Store! Just search by keywords: weapon, firearm, gun, sounds, effects. Hope you'll find what you need!
