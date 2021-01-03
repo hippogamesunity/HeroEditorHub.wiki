@@ -1,7 +1,6 @@
 * Use arrows to play animations (upper & lower body)
-* Use dropdowns to change body parts and equipment
-* Use palette to change body parts
+* Use tabs and inventory to change body parts and equipment
+* Change parts color (when possible)
 * Use [Save]/[Load] buttons to save and load characters prefabs
-* Use [Test] button to open [TestRoom]
-
-[TestRoom] is special demo scene where your characters can move, jump, hit and shoot.
+* Use **Test Room** to test your characters
+* Use SPRITE SHEET MAKER to dump your charaters to sprite sheets (sequences of PNG files)
