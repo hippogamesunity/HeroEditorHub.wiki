@@ -12,5 +12,4 @@ Character animation has 2 layers: **Upper** and **Lower**. This allows us to pla
 Most of animations have transitions from **Any State**. This means that they can be played at any time when certain conditions are met. You can select transitions and see their conditions. Conditions use **Parameters**, so you can see the full list of parameters in **Parameters** section of **Animator** window.
 
 In this way, you can play animations from code just by setting animation **Parameters** like this:
-
-`Animator.SetBool("Ready", true);`.
+* `Animator.SetBool("Ready", true);`.
