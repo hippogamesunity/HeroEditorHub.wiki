@@ -22,15 +22,3 @@ I can advise you [Magic Arsenal](https://assetstore.unity.com/packages/vfx/parti
 
 ### Where can I get new weapon sounds?
 Visit Unity Asset Store! Just search by keywords: weapon, firearm, gun, sounds, effects. Hope you'll find what you need!
-
-### Do the sprites from Fantasy Heroes compatible with Military Heroes Editor?
-Yes, they are fully compatible. You can simple copy weapons and equipment from FH to MH.
-
-### Do the sprites from Military Heroes compatible with Fantasy Heroes Editor?
-Yes, they are fully compatible. You can simple copy weapons and equipment from MH to FH.
-
-### Why FH price is much more then MH and SFH?
-Fantasy Heroes is our most popular asset, that's why it contains much more sprites. More artist's work results more high price, thanks for understanding.
-
-### I've got some visible artefacts (gray squares, lines, outline)
-Try to set camera's background color alfa to 0!
