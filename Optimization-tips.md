@@ -1,4 +1,4 @@
-At first, make sure that `Assets\HeroEditor\FantasyHeroes\Atlases\Sprites.spriteatlas` is set **Include in Build**. Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Setitngs/Editor`).
+At first, make sure that `Assets\HeroEditor\FantasyHeroes\Atlases\Sprites.spriteatlas` is set **Include in Build**. Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Settings/Editor`).
 
 If you're using icons, also **Include in Build** `Icons` atlas.
 
