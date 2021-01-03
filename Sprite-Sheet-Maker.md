@@ -1,0 +1,1 @@
+Wanna use our awesome characters outside of Unity? Maybe in other game engines? It’s no problem anymore as we made sprite sheet generator! Use SPRITE SHEET MAKER scene to load and dump your charaters to sprite sheets (sequences of PNG files).
