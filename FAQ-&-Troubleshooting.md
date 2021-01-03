@@ -8,11 +8,7 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 
 ### How can I add new weapons, armors and other sprites?
-1. Create new sprite, you can use any our sprite as sample
-2. Set the same sprite settings (and spritesheet for multiple sprites). You can use our script [Window/Hero Editor/Copy Sprite Layout]
-3. Make sure Resources/SpriteCollection contains your sprite (press Refresh if needed)
-4. If your sprite if firearm then add its params to FirearmCollection object
-5. Run and test!
+[Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
 
 ### How can I add new animations?
 We use Unity built-in animation system to create animations. So it's realy ease to create your own and modify ours!
