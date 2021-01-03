@@ -1,1 +1,1 @@
-Welcome tp **Hero Editor** WIKI! Please refer to **Pages** to table of contents.
+Welcome tp **Hero Editor** wiki! Please refer to **Pages** to table of contents.
