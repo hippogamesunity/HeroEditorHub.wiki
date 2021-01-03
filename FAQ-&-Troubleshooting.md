@@ -14,7 +14,7 @@ Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 [Animation tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Animation-tips)
 
 ### Does you editor support 4-direction characters?
-No, our characters are 2-directions.
+No, our characters are 2-directions. But we have another asset [Fantasy Heroes: 4-Directional Character Editor](http://u3d.as/1xP7)!
 
 ### Where can I get new weapon effects?
 You can find all required effects on the Asset Store!
