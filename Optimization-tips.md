@@ -9,6 +9,8 @@ Well, for example, all sprites from the asset packed to atlases will take about 
 
 To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases and create custom atlases that will include only sprites that you need. Alternatively, you can create a new custom atlas from code using `SpriteAtlas API` based on the list of sprites used.
 
+It may be very useful to analyze [Editor Logs](https://docs.unity3d.com/Manual/ReducingFilesize.html) after building a project to check the size of all resources packed.
+
 Also don't forget to check **Profiler** inside Unity!
 
 More info:
