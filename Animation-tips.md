@@ -2,7 +2,7 @@
 If you're a beginner in Unity, just refer to `CharacterAnimation.cs` for code examples. Otherwise, jump to the next section.
 
 ### How to edit and create new animations?
-We make all our animations with built-in Unity animation system. So you can edit them and create your own.
+We make all our animations with built-in Unity animation system. You can edit them and create your own, it's not so difficult as you may think.
 * You can find all animations in `HeroEditor/Common/Animation` folder
 * `Human.controller` contains all animation states and transitions, you can open it with **Animator** windows
 * Use **Animation** window to edit and create animations and transitions
