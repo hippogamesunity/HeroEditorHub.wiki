@@ -13,7 +13,7 @@ Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissi
 ### How to add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
 
-### How to play, edit and create new new animations?
+### How to play, edit and create new animations?
 [Animation tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Animation-tips)
 
 ### Does you editor support 4-direction characters?
