@@ -1,8 +1,7 @@
 We make all our animations with built-in Unity animation system. So you can edit them and create your own.
-* You can find all animations in _Animation_ folder
-* _Human.controller_ contains all animation data
-* Use _Animation_ window to edit and create animations
-* Use _Animator_ window to edit transitions
+* You can find all animations in `HeroEditor/Common/Animation` folder
+* `Human.controller` contains all animation states and transitions, you can open it with **Animator** windows
+* Use **Animation** window to edit and create animations and transitions
 
 Select _Dummy/Animation_ from the main scene or _Human.controller_ from _Project_ window. Then open _Window/Animator_. You will see all our animations.
 There are 2 layers: Upper and Lower. Each of them is independent. It means you can play any animation available for each layer simultaneously.
