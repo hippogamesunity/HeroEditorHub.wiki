@@ -7,10 +7,10 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 ### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
 Switch to IL2CPP and .NET 4.x from Build Settings and restart Unity.
 
-### How can I add new weapons, armors and other sprites?
+### How to add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
 
-### How can I play, edit and create new new animations?
+### How to play, edit and create new new animations?
 [Animation tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Animation-tips)
 
 ### Does you editor support 4-direction characters?
