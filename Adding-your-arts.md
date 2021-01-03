@@ -1,5 +1,6 @@
 ### How can I add new weapons, armors and other sprites?
-1. Create a new sprite, you can use any of our sprites as a sample
-2. Set the same sprite settings (and spritesheet for multimple sprites). You can use our script [Window/Hero Editor/Copy Sprite Layout]
-3. Make sure SpriteCollection object contains your sprite. Try pressing Update if not.
-4. Run and test!
+* At first, yes, this is legal, you can extend Hero Editor as you need.
+* Create a new sprite, you can use any of existing sprites as an example. Save your sprite in correct location (where other similar sprites).
+* Set the same sprite settings (with correct layout for multimple sprites). Use our script `Window/Hero Editor/Copy Sprite Layout` to copy sprite settings from existing sprites.
+* The next step is addinng your sprite to **SpriteCollection**. Simply select it and press **Refresh**, then make sure that your sprite is included.
+* Run and test!
