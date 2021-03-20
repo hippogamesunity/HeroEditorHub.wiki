@@ -1,7 +1,7 @@
 * At first, make sure that `Assets\HeroEditor\FantasyHeroes\Atlases\Sprites.spriteatlas` is set **Include in Build** (the same for **Military Heroes** and other). Then make sure that **Sprite Packer** is enabled (navigate to `Edit/Project Settings/Editor`).
 * If you're using icons, also **Include in Build** `Icons` atlas.
 * If you're using **Megapack**, **Include in Build** only the atlases that you need.
-* To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases (set IncludeInBuild=False) and create custom atlases that will include only sprites that you need. Alternatively, you can create a new custom atlas from code using [SpriteAtlas API](https://docs.unity3d.com/ScriptReference/U2D.SpriteAtlas.html) based on the list of sprites used.
+* To optimize your build size simply remove unused sprites. You can delete unused sprites or you can disable default atlases (set 'IncludeInBuild=False') and create custom atlases that will include only sprites that you need. Alternatively, you can create a new custom atlas from code using [SpriteAtlas API](https://docs.unity3d.com/ScriptReference/U2D.SpriteAtlas.html) based on the list of sprites used.
 * It may be very useful to analyze [Editor Logs](https://docs.unity3d.com/Manual/ReducingFilesize.html) after building a project to check the size of all resources packed. You can discover all unused but packed resoures here.
 * Also don't forget to check **Profiler** inside Unity!
 
