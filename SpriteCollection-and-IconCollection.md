@@ -1,0 +1,2 @@
+You can find `SpriteCollection` and `IconCollection` in **Resources**.
+These collections are initialized automatically so you can access them via `SpriteCollection.Instances` and `IconCollection.Instances` (they are dictionaries with keys like 'FantasyHeroes', 'MilitaryHeroes' and other).
