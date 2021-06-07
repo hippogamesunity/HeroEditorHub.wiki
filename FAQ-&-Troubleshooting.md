@@ -7,6 +7,9 @@ After enabling LWRP you should fix all user shaders by replacing _"LightMode" = 
 ### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
 Switch to **Scripting Backend = IL2CPP** and **Api Compatibility Level = .NET 4.x** from Build Settings - Player Settings - Other Settings and restart Unity.
 
+### Issues with Newtonsoft.Json
+Include **Newtonsoft.Json.dll** to builds. If this package was already included from Package Manager, simply exclude **Newtonsoft.Json.dll** from builds.
+
 ### Do you need custom arts (comissions)?
 Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h. All custom arts will be included to our asset and will be deployed as **.package** (included to **SpriteCollection** and **IconCollection** as well). Also you can jump to the next section if you want to create new arts by yourself.
 
