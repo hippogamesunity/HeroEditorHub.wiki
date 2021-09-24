@@ -7,5 +7,5 @@ Most popular sections:
 * [Sprite Sheet Maker](https://github.com/hippogamesunity/HeroEditorHub/wiki/Sprite-Sheet-Maker)
 * [Optimization tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Optimization-tips)
 
-Videos:
+### Videos:
 * [Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)
