@@ -8,4 +8,4 @@ Most popular sections:
 * [Optimization tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Optimization-tips)
 
 Videos:
-[Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)
+* [Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)
