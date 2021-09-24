@@ -8,4 +8,5 @@ Most popular sections:
 * [Optimization tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Optimization-tips)
 
 ### Videos:
+* [Unity Tutorial - Fantasy Heroes: Character Editor](https://www.youtube.com/watch?v=6eKtx2JPxzw)
 * [Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)
