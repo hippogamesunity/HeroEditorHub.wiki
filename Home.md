@@ -6,3 +6,6 @@ Most popular sections:
 * [Changing equipment at runtime](https://github.com/hippogamesunity/HeroEditorHub/wiki/Changing-equipment-at-runtime)
 * [Sprite Sheet Maker](https://github.com/hippogamesunity/HeroEditorHub/wiki/Sprite-Sheet-Maker)
 * [Optimization tips](https://github.com/hippogamesunity/HeroEditorHub/wiki/Optimization-tips)
+
+Videos:
+[Hero Editor Tutorial: SpriteCollection, IconsCollection and how to add custom sprites](https://www.youtube.com/watch?v=NJEaifkn9DA)
