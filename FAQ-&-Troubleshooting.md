@@ -9,6 +9,9 @@ Make sure you've set Auto Graphic API (Player Settings).
 ### Compatibility with LWRP (purple eyes)
 After enabling LWRP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline"_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).
 
+### Compatibility with URP
+Check Shaders/GrayPaintURP2DLit, there is a solution provided by Wolfeye3275.
+
 ### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
 Switch to **Scripting Backend = IL2CPP** and **Api Compatibility Level = .NET 4.x** from Build Settings - Player Settings - Other Settings and restart Unity.
 
