@@ -16,7 +16,7 @@ Switch to **Scripting Backend = IL2CPP** and **Api Compatibility Level = .NET 4.
 Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment calls.
 
 ### Do you need custom arts (comissions)?
-Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h. All custom arts will be included to our asset and will be deployed as **.package** (included to **SpriteCollection** and **IconCollection** as well). Also you can jump to the next section if you want to create new arts by yourself.
+Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h for non-exclusive arts. All custom arts will be included to our asset and will be deployed as **.package** (included to **SpriteCollection** and **IconCollection** as well). Also you can jump to the next section if you want to create new arts by yourself.
 
 ### How to add new weapons, armors and other sprites?
 [Adding custom arts](https://github.com/hippogamesunity/HeroEditorHub/wiki/Adding-custom-arts)
