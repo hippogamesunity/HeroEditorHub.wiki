@@ -1,4 +1,4 @@
-Navigate to `HeroEditor/FantasyInventory/Scenes/`, you'll `Inventory` and `Trader` scenes there.
+Navigate to `HeroEditor/FantasyInventory/Scenes/`, you'll see `Inventory` and `Trader` scenes there.
 
 `ItemCollection` is a list of all possible game (logical) items in your game. `ItemCollection` instance should be present on each scene. You should register all new items here. Game (logical) items are mapped with sprites from `IconCollection` and `SpriteCollection`.
 
