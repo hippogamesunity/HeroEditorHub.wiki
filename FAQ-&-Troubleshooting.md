@@ -1,4 +1,5 @@
 ### Issues with Newtonsoft.Json (missed/duplicated)
+* Go to **Project** window, use search to find and select `Newtonsoft.Json.dll`. Then go to **Inspector** window and check or uncheck **Any Platform**, then uncheck or check **Exclude Platforms**, then press **Apply** and wait a few seconds.
 * If **com.unity.nuget.newtonsoft-json@2.0** is already included/referenced in your project, find **Newtonsoft.Json.dll** in the asset folder and exclude it from builds (**Select platforms for plugin**).
 * If **com.unity.nuget.newtonsoft-json@2.0** is not included/referenced in your project, find **Newtonsoft.Json.dll** in the asset folder and include it to builds.
 * **com.unity.nuget.newtonsoft-json@2.0** may be included by default as a dependency via **packages-lock.json** in new projects. It's referenced by **Version Control 1.15.7** package from Unity Registry (this package is included by default starting from Unity 2020).
