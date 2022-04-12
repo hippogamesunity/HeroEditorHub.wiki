@@ -5,7 +5,7 @@
 * **com.unity.nuget.newtonsoft-json@2.0** may be included as a dependency by other packages like **Remote Config** or **Version Control 1.15.7**.
 
 ### The name 'FSB' does not exist in the current context
-Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment all calls to SFB. SFB only works with `Mono Scripting Backend` and `.NET 4.x`.
+Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment all calls to SFB (if you don't need the file picker functionality). SFB only works with `Mono Scripting Backend` and `.NET 4.x`.
 
 ### No eyes in builds
 Make sure you've set Auto Graphic API (Player Settings).
