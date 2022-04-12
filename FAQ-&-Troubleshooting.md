@@ -4,6 +4,9 @@
 * If **com.unity.nuget.newtonsoft-json@2.0** is not included/referenced in your project, find **Newtonsoft.Json.dll** in the asset folder and include it to builds.
 * **com.unity.nuget.newtonsoft-json@2.0** may be included as a dependency by other packages like **Remote Config** or **Version Control 1.15.7**.
 
+### The name 'FSB' does not exist in the current context
+Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment all calls to SFB. SFB only works with `Mono Scripting Backend` and `.NET 4.x`.
+
 ### No eyes in builds
 Make sure you've set Auto Graphic API (Player Settings).
 
@@ -15,9 +18,6 @@ Check **Shaders/GrayPaintURP2DLit**, there is a solution provided by Wolfeye3275
 
 ### The type or namespace name 'UI' does not exist in the namespace 'UnityEngine' (are you missing an assembly reference?)
 Switch to **Scripting Backend = IL2CPP** and **Api Compatibility Level = .NET 4.x** from Build Settings - Player Settings - Other Settings and restart Unity.
-
-### The name 'FSB' does not exist in the current context
-Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser) (3rd party asset) or just comment calls.
 
 ### Do you need custom arts (comissions)?
 Contact us on [Discord](https://discord.gg/4ht2AhW). Sometimes we accept comissions. The price is about 30$/h for non-exclusive arts. All custom arts will be included to our asset and will be deployed as **.package** (included to **SpriteCollection** and **IconCollection** as well). Also you can jump to the next section if you want to create new arts by yourself.
