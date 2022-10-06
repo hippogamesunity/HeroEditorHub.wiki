@@ -12,9 +12,6 @@ Import [Unity Standalone File Browser](https://github.com/gkngkc/UnityStandalone
 * Navigate to `Graphics Settings > Always Included Shaders` and include `GrayPaint` shader.
 * Try switching to the Built-in Render Pipeline (the shader tested with it and works 100%).
 
-### Compatibility with LWRP (purple eyes)
-After enabling LWRP you should fix all user shaders by replacing _"LightMode" = "ForwardBase"_ with _"RenderPipeline" = "LightweightPipeline"_ (update GrayPaint.shader). Refer to GrayPaintLWRP.shader (included, the same folder).
-
 ### Compatibility with URP
 Check **Shaders/GrayPaintURP2DLit**, there is a solution provided by Wolfeye3275.
 
