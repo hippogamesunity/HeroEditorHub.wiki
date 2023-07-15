@@ -6,7 +6,7 @@ In short, this license allows you to use assets as incorporated and embedded com
 You can contact us for Extended License if you want to use our assets for physical products (board games, promotion materials and other) or NFT (blockchain apps and marketplaces). This license in non exclusive. It costs $1000 (a contract fee) + 10% revenue share for most cases. A signed contract is required.
 
 ## Exclusive License
-We can create exclusive artworks in the same style for your projects for $60/h. Non-exclusive for $30/h (when possible).
+We can create exclusive artworks in the same style for your projects for $60/h.
 
 ## Contact us
 hippogamesunity@gmail.com
