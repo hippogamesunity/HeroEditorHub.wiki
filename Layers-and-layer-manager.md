@@ -1,7 +1,5 @@
-When you have multiple charactes on a scene they may become overlapped. To handle the correct order of different character's parts you can use 2 solutions:
-- use **Sorting Layer**. Each **Sprite Renderer** has **Sorting Layer** and **Order in Layer**. Each character has **Sorting Group** attached to **Body**.
-- use **Z-coordinate** if your world is 3D.
+When there are multiple charactes on a scene, you may want to order them to overlap each other.
 
-There is **LayerManager** script attached to all characters which can help you to manage the correct order. It contains ordered sprite list and handles sprite overlapping. All sprites have **Sorting Layer/Order in Layer** as multiples of 5: 0, 5, 10, 15 and so on. That way we’ll be able to insert new layers in future. There is also **Sorting Group** attached to **Body**. **LayerManager** has a property with **Sorting Group**. You can also handle overlapping with UI using **Sorting Group**.
+`LayerManager` component (custom) is attached to all characters. It contains `Sprites` property that can be used to iterate over all sprites. It also contains a link to `Sorting Group` component (built-in). `Sorting Group` component is attached to `Body` game object. You can use it to order characters, just change `Order in Layer`.
 
-If your character is moving by Z axis, then you’d better use Z coordinate for layers instead of Sorting Layer. **LayerManager** will help you to switch your sprite order by Sorting Order or Z coordinate. Just view it in **Inspector** and find **Set order** buttons.
+If you want to order characters based in Y-coordinate, use `Sorting Group` as well. Create a custom script that will update `Order in Layer` based on Y-coordinate.
