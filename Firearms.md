@@ -1,4 +1,4 @@
-Start from finding **FirearmCollection** (Scriptable Object) located in Resources. It contains the full list of all firearms with all parameters. The main params are **Fire Muzzle Prefab** and **Projectile Prefab**.
+Start from finding **FirearmCollection** (Scriptable Object) located in Resources. It contains the full list of all firearms with all parameters. Important params are **Fire Muzzle Prefab** and **Projectile Prefab**.
 
 **Firearm** script responsible for shooting is located in **CharacterScripts** folder. It's attached to all characters (Pelvis/Torso/ArmR[1]/ForearmR/HandR/Firearm). There are also **FirearmFire** and **FirearmReload** scripts.
 
