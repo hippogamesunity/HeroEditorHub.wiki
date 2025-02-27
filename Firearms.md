@@ -1,8 +1,5 @@
-Firearms are only supported in **Military Heroes** and **Sci-Fi Heroes**.
-The mechanic is a little bit complicated now but I'm planning to improve it in future releases.
+Start from finding **FirearmCollection** (Scriptable Object) located in Resources. It contains the full list of all firearms with all parameters. The main params are **Fire Muzzle Prefab** and **Projectile Prefab**.
 
-The first thing you should to look at is **FirearmCollection**, it's Scriptable Object located in Resources. It contains the full list of all firearms with all parameters. The main params are **Fire Muzzle Prefab** and **Projectile Prefab**.
+**Firearm** script is located under **CharacterScripts** folder and attached any character (Pelvis/Torso/ArmR[1]/ForearmR/HandR/Firearm). There are also **FirearmFire** and **FirearmReload** scripts.
 
-The second thing is **Firearm** script located under **CharacterScripts** folder and attached any character (Pelvis/Torso/ArmR[1]/ForearmR/HandR/Firearm). There are also **FirearmFire** and **FirearmReload** scripts.
-
-To set firearms from code you need to call **Character.BuildFirearms(...)** and pass a **FirearmParams** instance. You can get **FirearmParams** from **FirearmCollection** (which is a singleton accessible by **FirearmCollection.Instance**).
+To set firearms from code you need to call **Character.BuildFirearms(...)** and pass a **FirearmParams** instance. You can get **FirearmParams** from **FirearmCollection**.
